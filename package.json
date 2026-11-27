@@ -1,0 +1,8 @@
+{
+  "name": "two-sentence-horror",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Entry for make.fun's Two-Sentence Horror bounty: writes one two-sentence horror story to /output/entry.txt.",
+  "license": "MIT"
+}
